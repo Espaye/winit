@@ -63,3 +63,4 @@ changelog entry.
   compositor added and removed while the event loop was not running no longer closes the connection.
 - On Windows, keep a window within its minimum and maximum size when the system moves it, as
   it does when the window's monitor is disconnected.
+- On Windows, fix the classic title bar and border flashing over a window as it leaves fullscreen.
