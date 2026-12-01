@@ -49,6 +49,7 @@ changelog entry.
   suspended window's configures while the application isn't presenting.
 - On macOS, add the opt-in `macos-quit-as-close` feature to review native Quit requests through window close handlers and return normally from `run_app_on_demand`.
 - Add `Ime::DeleteSurrounding`, implemented on macOS, for input that replaces text before the cursor.
+- On Windows, add `WindowAttributesExtWindows::with_composited_fullscreen` to keep a borderless fullscreen window composed by DWM, which avoids a black frame on some graphics drivers as it enters or leaves fullscreen.
 
 ### Fixed
 
